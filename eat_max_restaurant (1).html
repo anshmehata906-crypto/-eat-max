@@ -1,0 +1,2120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EAT MAX RESTAURANT LLC | Premium Kerala & Cafe Dining in Al Jaddaf, Dubai</title>
+    <meta name="description" content="EAT MAX RESTAURANT LLC - Authentic Kerala flavors, premium cafe vibes, and affordable dining in Al Jaddaf, Dubai. Open daily until 2 AM. Dine-in, kerbside pickup & delivery.">
+    <meta name="keywords" content="Kerala restaurant Dubai, Al Jaddaf restaurant, affordable dining Dubai, Kerala cuisine, shawarma, grilled chicken, smoothies, family restaurant">
+    <meta property="og:title" content="EAT MAX RESTAURANT LLC | Al Jaddaf, Dubai">
+    <meta property="og:description" content="Authentic Kerala flavors, premium cafe vibes, and affordable dining in the heart of Al Jaddaf.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="en_AE">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --warm-white: #FAF9F6;
+            --soft-cream: #F5F0E8;
+            --matte-black: #1A1A1A;
+            --beige: #D4C5B0;
+            --charcoal: #3D3D3D;
+            --warm-orange: #E07A3E;
+            --subtle-gold: #C9A96E;
+            --light-gray: #8A8A8A;
+            --glass-bg: rgba(250, 249, 246, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --shadow-medium: 0 16px 48px rgba(0, 0, 0, 0.12);
+            --shadow-glow: 0 0 40px rgba(224, 122, 62, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--warm-white);
+            color: var(--matte-black);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        /* ===== SCROLLBAR ===== */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--soft-cream); }
+        ::-webkit-scrollbar-thumb { background: var(--beige); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--warm-orange); }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes glowPulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(224, 122, 62, 0.2); }
+            50% { box-shadow: 0 0 40px rgba(224, 122, 62, 0.4); }
+        }
+        @keyframes rotateBadge {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+        .delay-4 { transition-delay: 0.4s; }
+        .delay-5 { transition-delay: 0.5s; }
+
+        /* ===== NAVIGATION ===== */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 1rem 2rem;
+            transition: all 0.4s ease;
+            background: transparent;
+        }
+        .navbar.scrolled {
+            background: rgba(250, 249, 246, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            box-shadow: var(--shadow-soft);
+            padding: 0.75rem 2rem;
+        }
+        .navbar.scrolled .nav-link,
+        .navbar.scrolled .logo-text {
+            color: var(--matte-black);
+        }
+        .navbar.scrolled .logo-sub {
+            color: var(--charcoal);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--warm-white);
+            letter-spacing: 2px;
+            transition: color 0.3s;
+        }
+        .logo-sub {
+            font-size: 0.6rem;
+            color: rgba(255,255,255,0.7);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        .nav-link {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: rgba(255,255,255,0.9);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: relative;
+            transition: color 0.3s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--warm-orange);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after { width: 100%; }
+        .nav-link:hover { color: var(--warm-orange); }
+
+        .nav-cta {
+            background: var(--warm-orange);
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .nav-cta:hover {
+            background: #c96a32;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--warm-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        .navbar.scrolled .mobile-menu-btn { color: var(--matte-black); }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: var(--matte-black);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1920&q=80') center/cover no-repeat;
+            opacity: 0.4;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(26,26,26,0.85) 0%, rgba(61,61,61,0.6) 50%, rgba(26,26,26,0.9) 100%);
+        }
+        .hero-gradient-accent {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 70% 50%, rgba(224,122,62,0.15) 0%, transparent 60%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-left {
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: var(--subtle-gold);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            animation: fadeIn 1.2s ease-out;
+        }
+        .hero-badge i { color: var(--warm-orange); }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            color: var(--warm-white);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+        .hero-title span {
+            color: var(--warm-orange);
+            font-style: italic;
+        }
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.75);
+            max-width: 500px;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary {
+            background: var(--warm-orange);
+            color: white;
+            box-shadow: 0 4px 20px rgba(224,122,62,0.3);
+        }
+        .btn-primary:hover {
+            background: #c96a32;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-glow);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--warm-white);
+            border: 1.5px solid rgba(255,255,255,0.3);
+        }
+        .btn-outline:hover {
+            border-color: var(--warm-orange);
+            color: var(--warm-orange);
+            transform: translateY(-3px);
+        }
+
+        .hero-info-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+        .info-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s;
+        }
+        .info-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(224,122,62,0.3);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+        }
+        .info-card-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: rgba(224,122,62,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--warm-orange);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        .info-card-text {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.9);
+            font-weight: 500;
+        }
+        .info-card-text small {
+            display: block;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.7rem;
+            font-weight: 400;
+        }
+
+        .hero-right {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image-main {
+            width: 100%;
+            max-width: 500px;
+            aspect-ratio: 1;
+            border-radius: 30px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            animation: scaleIn 1s ease-out 0.3s both;
+        }
+        .hero-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .hero-image-main:hover img { transform: scale(1.05); }
+
+        .floating-card {
+            position: absolute;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 1rem 1.25rem;
+            box-shadow: var(--shadow-medium);
+            animation: float 4s ease-in-out infinite;
+        }
+        .floating-card-1 {
+            top: 10%;
+            right: -10%;
+            animation-delay: 0s;
+        }
+        .floating-card-2 {
+            bottom: 15%;
+            left: -15%;
+            animation-delay: 1.5s;
+        }
+        .floating-card-3 {
+            top: 50%;
+            right: -5%;
+            animation-delay: 0.8s;
+        }
+        .floating-card img {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            object-fit: cover;
+            margin-bottom: 0.5rem;
+        }
+        .floating-card-text {
+            font-size: 0.75rem;
+            color: var(--warm-white);
+            font-weight: 600;
+        }
+        .floating-card-price {
+            font-size: 0.85rem;
+            color: var(--warm-orange);
+            font-weight: 700;
+        }
+
+        .delivery-badge {
+            position: absolute;
+            bottom: -20px;
+            right: 20%;
+            background: var(--warm-orange);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: var(--shadow-glow);
+            animation: pulse 2s ease-in-out infinite;
+            z-index: 3;
+        }
+
+        /* ===== SECTION COMMON ===== */
+        section {
+            position: relative;
+        }
+        .section-padding {
+            padding: 6rem 2rem;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .section-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--warm-orange);
+            margin-bottom: 1rem;
+        }
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            color: var(--matte-black);
+            margin-bottom: 1rem;
+        }
+        .section-title span {
+            color: var(--warm-orange);
+            font-style: italic;
+        }
+        .section-subtitle {
+            font-size: 1rem;
+            color: var(--light-gray);
+            max-width: 600px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        /* ===== MENU SECTION ===== */
+        .menu-section {
+            background: linear-gradient(180deg, var(--warm-white) 0%, var(--soft-cream) 100%);
+        }
+        .menu-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        .menu-tab {
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: 1.5px solid var(--beige);
+            background: transparent;
+            color: var(--charcoal);
+            transition: all 0.3s;
+        }
+        .menu-tab.active, .menu-tab:hover {
+            background: var(--matte-black);
+            color: var(--warm-white);
+            border-color: var(--matte-black);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .menu-card {
+            background: var(--warm-white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+        }
+        .menu-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-medium), 0 0 30px rgba(224,122,62,0.1);
+        }
+        .menu-card-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+        .menu-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .menu-card:hover .menu-card-image img {
+            transform: scale(1.08);
+        }
+        .menu-card-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--warm-orange);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .menu-card-rating {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255,255,255,0.95);
+            padding: 0.3rem 0.7rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            color: var(--matte-black);
+        }
+        .menu-card-rating i { color: #FFB800; font-size: 0.7rem; }
+
+        .menu-card-body {
+            padding: 1.5rem;
+        }
+        .menu-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            color: var(--matte-black);
+            margin-bottom: 0.5rem;
+        }
+        .menu-card-desc {
+            font-size: 0.85rem;
+            color: var(--light-gray);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+        .menu-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu-card-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--warm-orange);
+        }
+        .menu-card-price span {
+            font-size: 0.8rem;
+            color: var(--light-gray);
+            font-weight: 400;
+        }
+        .add-to-cart {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--matte-black);
+            color: white;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+        .add-to-cart:hover {
+            background: var(--warm-orange);
+            transform: scale(1.1);
+            box-shadow: var(--shadow-glow);
+        }
+
+        /* ===== WHY CHOOSE US ===== */
+        .why-section {
+            background: var(--matte-black);
+            color: var(--warm-white);
+        }
+        .why-section .section-title { color: var(--warm-white); }
+        .why-section .section-subtitle { color: rgba(255,255,255,0.5); }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .feature-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.4s;
+        }
+        .feature-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(224,122,62,0.3);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+        }
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            background: rgba(224,122,62,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.2rem;
+            color: var(--warm-orange);
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+        .feature-card:hover .feature-icon {
+            background: var(--warm-orange);
+            color: white;
+            transform: scale(1.1);
+        }
+        .feature-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--warm-white);
+        }
+        .feature-desc {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.5;
+        }
+
+        /* ===== GALLERY SECTION ===== */
+        .gallery-section {
+            background: var(--warm-white);
+        }
+        .gallery-masonry {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 250px;
+            gap: 1rem;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(26,26,26,0.6) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .gallery-item:hover::after { opacity: 1; }
+        .gallery-item-overlay {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            right: 1rem;
+            z-index: 2;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s;
+        }
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gallery-item-title {
+            font-family: 'Playfair Display', serif;
+            color: white;
+            font-size: 1rem;
+        }
+        .gallery-item-1 { grid-column: span 2; grid-row: span 2; }
+        .gallery-item-2 { grid-column: span 1; grid-row: span 1; }
+        .gallery-item-3 { grid-column: span 1; grid-row: span 2; }
+        .gallery-item-4 { grid-column: span 1; grid-row: span 1; }
+        .gallery-item-5 { grid-column: span 2; grid-row: span 1; }
+        .gallery-item-6 { grid-column: span 1; grid-row: span 1; }
+        .gallery-item-7 { grid-column: span 1; grid-row: span 1; }
+        .gallery-item-8 { grid-column: span 2; grid-row: span 1; }
+
+        /* ===== REVIEWS SECTION ===== */
+        .reviews-section {
+            background: linear-gradient(180deg, var(--soft-cream) 0%, var(--warm-white) 100%);
+        }
+        .reviews-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        .review-stat {
+            text-align: center;
+        }
+        .review-stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--warm-orange);
+            font-weight: 700;
+        }
+        .review-stat-label {
+            font-size: 0.85rem;
+            color: var(--light-gray);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .review-stars {
+            color: #FFB800;
+            font-size: 1.2rem;
+            margin-top: 0.3rem;
+        }
+
+        .reviews-carousel {
+            position: relative;
+            overflow: hidden;
+        }
+        .reviews-track {
+            display: flex;
+            gap: 1.5rem;
+            transition: transform 0.5s ease;
+            padding: 1rem 0;
+        }
+        .review-card {
+            min-width: 380px;
+            max-width: 380px;
+            background: var(--warm-white);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid rgba(212,197,176,0.3);
+            transition: all 0.3s;
+        }
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-medium);
+        }
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .review-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--warm-orange), var(--subtle-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .review-meta h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--matte-black);
+        }
+        .review-meta .review-stars-small {
+            color: #FFB800;
+            font-size: 0.75rem;
+        }
+        .review-text {
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            line-height: 1.7;
+            font-style: italic;
+        }
+        .review-date {
+            font-size: 0.75rem;
+            color: var(--light-gray);
+            margin-top: 1rem;
+        }
+
+        .carousel-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .carousel-btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: 1.5px solid var(--beige);
+            background: var(--warm-white);
+            color: var(--matte-black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+        .carousel-btn:hover {
+            background: var(--matte-black);
+            color: white;
+            border-color: var(--matte-black);
+        }
+
+        /* ===== LOCATION SECTION ===== */
+        .location-section {
+            background: var(--matte-black);
+            color: var(--warm-white);
+        }
+        .location-section .section-title { color: var(--warm-white); }
+        .location-section .section-subtitle { color: rgba(255,255,255,0.5); }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: stretch;
+        }
+        .location-map {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            height: 100%;
+            min-height: 400px;
+        }
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+            border: none;
+            filter: grayscale(0.3) contrast(1.1);
+        }
+        .location-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .location-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 1.5rem;
+            transition: all 0.3s;
+        }
+        .location-card:hover {
+            border-color: rgba(224,122,62,0.3);
+            transform: translateX(4px);
+        }
+        .location-card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+        }
+        .location-card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: rgba(224,122,62,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--warm-orange);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        .location-card-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255,255,255,0.5);
+            font-weight: 500;
+        }
+        .location-card-value {
+            font-size: 1rem;
+            color: var(--warm-white);
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .location-card-value a {
+            color: var(--warm-orange);
+            transition: color 0.3s;
+        }
+        .location-card-value a:hover { color: var(--subtle-gold); }
+
+        .location-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        .location-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        .location-btn-primary {
+            background: var(--warm-orange);
+            color: white;
+        }
+        .location-btn-primary:hover {
+            background: #c96a32;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-glow);
+        }
+        .location-btn-outline {
+            background: transparent;
+            color: var(--warm-white);
+            border: 1.5px solid rgba(255,255,255,0.2);
+        }
+        .location-btn-outline:hover {
+            border-color: var(--warm-orange);
+            color: var(--warm-orange);
+        }
+
+        .business-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .business-tag {
+            background: rgba(201,169,110,0.15);
+            color: var(--subtle-gold);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #0F0F0F;
+            color: var(--warm-white);
+            padding: 5rem 2rem 2rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-brand .logo-text {
+            color: var(--warm-white);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .footer-brand .logo-sub {
+            color: rgba(255,255,255,0.4);
+            margin-bottom: 1rem;
+        }
+        .footer-brand p {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        .footer-social {
+            display: flex;
+            gap: 0.75rem;
+        }
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.6);
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+        .footer-social a:hover {
+            background: var(--warm-orange);
+            border-color: var(--warm-orange);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .footer-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--subtle-gold);
+            margin-bottom: 1.5rem;
+        }
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        .footer-links a {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+            transition: color 0.3s;
+        }
+        .footer-links a:hover { color: var(--warm-orange); }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+        }
+        .footer-contact-item i {
+            color: var(--warm-orange);
+            margin-top: 0.2rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-hours {
+            margin-top: 1rem;
+        }
+        .footer-hour-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            padding: 0.4rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer-hour-row span:last-child {
+            color: var(--warm-orange);
+            font-weight: 500;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .footer-copyright {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.3);
+        }
+        .footer-tagline {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.3);
+            font-style: italic;
+        }
+
+        /* ===== FLOATING WHATSAPP ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 999;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 8px 24px rgba(37,211,102,0.3);
+            transition: all 0.3s;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-4px);
+            box-shadow: 0 12px 32px rgba(37,211,102,0.4);
+        }
+
+        /* ===== MOBILE BOTTOM NAV ===== */
+        .mobile-bottom-nav {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(250, 249, 246, 0.95);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(0,0,0,0.05);
+            z-index: 998;
+            padding: 0.5rem 0;
+        }
+        .mobile-bottom-nav-items {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .mobile-nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.2rem;
+            color: var(--light-gray);
+            font-size: 0.65rem;
+            font-weight: 500;
+            padding: 0.3rem 0.5rem;
+            transition: color 0.3s;
+        }
+        .mobile-nav-item i {
+            font-size: 1.1rem;
+        }
+        .mobile-nav-item.active,
+        .mobile-nav-item:hover {
+            color: var(--warm-orange);
+        }
+
+        /* ===== LOADING SCREEN ===== */
+        .loading-screen {
+            position: fixed;
+            inset: 0;
+            background: var(--matte-black);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity 0.6s ease, visibility 0.6s;
+        }
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .loading-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--warm-white);
+            letter-spacing: 4px;
+            margin-bottom: 1rem;
+        }
+        .loading-bar {
+            width: 200px;
+            height: 2px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .loading-bar-fill {
+            height: 100%;
+            background: var(--warm-orange);
+            width: 0%;
+            animation: loadFill 1.5s ease-out forwards;
+        }
+        @keyframes loadFill {
+            to { width: 100%; }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .hero-content { grid-template-columns: 1fr; text-align: center; }
+            .hero-left { order: 2; }
+            .hero-right { order: 1; }
+            .hero-subtitle { margin: 0 auto 2rem; }
+            .hero-buttons { justify-content: center; }
+            .hero-info-cards { max-width: 500px; margin: 0 auto; }
+            .floating-card { display: none; }
+            .hero-image-main { max-width: 350px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .gallery-masonry { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+            .gallery-item-1 { grid-column: span 2; grid-row: span 2; }
+            .gallery-item-3 { grid-column: span 1; grid-row: span 1; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+            .section-padding { padding: 4rem 1.5rem; }
+            .hero-content { padding: 7rem 1.5rem 3rem; }
+            .hero-title { font-size: 2.2rem; }
+            .location-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .gallery-masonry { grid-template-columns: 1fr 1fr; grid-auto-rows: 150px; }
+            .gallery-item-1 { grid-column: span 2; grid-row: span 2; }
+            .review-card { min-width: 300px; max-width: 300px; }
+            .mobile-bottom-nav { display: block; }
+            .whatsapp-float { bottom: 5rem; right: 1rem; width: 50px; height: 50px; font-size: 1.5rem; }
+            body { padding-bottom: 70px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-info-cards { grid-template-columns: 1fr; }
+            .menu-grid { grid-template-columns: 1fr; }
+            .features-grid { grid-template-columns: 1fr; }
+            .reviews-stats { gap: 1.5rem; }
+        }
+
+        /* ===== MOBILE MENU OVERLAY ===== */
+        .mobile-menu-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(26,26,26,0.95);
+            backdrop-filter: blur(20px);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s;
+        }
+        .mobile-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .mobile-menu-overlay .nav-link {
+            font-size: 1.5rem;
+            color: var(--warm-white);
+        }
+        .mobile-menu-close {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--warm-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">EAT MAX</div>
+        <div class="loading-bar">
+            <div class="loading-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">EAT MAX</span>
+                <span class="logo-sub">RESTAURANT LLC</span>
+            </a>
+            <div class="nav-links">
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#location" class="nav-link">Location</a>
+                <a href="tel:+971553107788" class="nav-cta">Call Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="#menu" class="nav-link" onclick="closeMobileMenu()">Menu</a>
+        <a href="#gallery" class="nav-link" onclick="closeMobileMenu()">Gallery</a>
+        <a href="#reviews" class="nav-link" onclick="closeMobileMenu()">Reviews</a>
+        <a href="#location" class="nav-link" onclick="closeMobileMenu()">Location</a>
+        <a href="tel:+971553107788" class="btn btn-primary" onclick="closeMobileMenu()">Call Now</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient-accent"></div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <i class="fas fa-award"></i>
+                    Women-Owned Business
+                </div>
+                <h1 class="hero-title">
+                    Fresh Flavors.<br>
+                    Fast Service.<br>
+                    <span>Dubai's Favorite</span><br>
+                    Budget Dining Spot.
+                </h1>
+                <p class="hero-subtitle">
+                    Authentic Kerala flavors, premium cafe vibes, and affordable dining in the heart of Al Jaddaf. Experience the perfect blend of tradition and modernity.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <i class="fas fa-utensils"></i> View Menu
+                    </a>
+                    <a href="https://wa.me/971553107788" target="_blank" class="btn btn-outline">
+                        <i class="fab fa-whatsapp"></i> Order Online
+                    </a>
+                    <a href="https://maps.google.com/?q=Pulse+Al+Jadaf+Hotel" target="_blank" class="btn btn-outline">
+                        <i class="fas fa-location-arrow"></i> Get Directions
+                    </a>
+                </div>
+                <div class="hero-info-cards">
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-star"></i></div>
+                        <div class="info-card-text">
+                            4.1 Rating
+                            <small>815+ Reviews</small>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+                        <div class="info-card-text">
+                            Open Until 2 AM
+                            <small>Daily Service</small>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-wallet"></i></div>
+                        <div class="info-card-text">
+                            AED 1 – 50
+                            <small>Budget Friendly</small>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-card-text">
+                            Al Jaddaf, Dubai
+                            <small>Pulse Al Jaddaf Hotel</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-main">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/cad93af4787a69d3f29dc3b1000177924b9a7fb9.jpg" alt="Premium Grilled Chicken at EAT MAX Restaurant">
+                </div>
+                <div class="floating-card floating-card-1">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.cookclickndevour.com/98b8e8705fb2302226babbcc2171deb086b90848.jpg" alt="Schezwan Fried Rice">
+                    <div class="floating-card-text">Schezwan Fried Rice</div>
+                    <div class="floating-card-price">AED 18</div>
+                </div>
+                <div class="floating-card floating-card-2">
+                    <img src="https://kimi-web-img.moonshot.cn/img/bitesofwellness.com/46b4a69d7e27f7b3cf4cb94658e0979f54d105fb.webp" alt="Fresh Smoothies">
+                    <div class="floating-card-text">Berry Smoothie</div>
+                    <div class="floating-card-price">AED 15</div>
+                </div>
+                <div class="floating-card floating-card-3">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cookoverheels.com/9e7b3f80e4d12fdba721ab8551752bbe76beedda.jpg" alt="Paneer Kadhai">
+                    <div class="floating-card-text">Paneer Kadhai</div>
+                    <div class="floating-card-price">AED 22</div>
+                </div>
+                <div class="delivery-badge">
+                    <i class="fas fa-motorcycle"></i> Fast Delivery Available
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-section section-padding" id="why-us">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">Our Promise</div>
+                <h2 class="section-title">Why Choose <span>EAT MAX</span></h2>
+                <p class="section-subtitle">Experience dining that combines authentic flavors with modern hospitality, right here in Al Jaddaf.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon"><i class="fas fa-pepper-hot"></i></div>
+                    <h3 class="feature-title">Authentic Kerala Cuisine</h3>
+                    <p class="feature-desc">Traditional recipes passed down through generations, bringing the true taste of Kerala to Dubai.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h3 class="feature-title">Fresh Ingredients</h3>
+                    <p class="feature-desc">We source only the freshest produce and premium spices for every dish we prepare.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-3">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3 class="feature-title">Fast Delivery</h3>
+                    <p class="feature-desc">Hot, fresh meals delivered to your doorstep with our efficient delivery service.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-4">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h3 class="feature-title">Affordable Pricing</h3>
+                    <p class="feature-desc">Premium quality at budget-friendly prices. Great food doesn't have to break the bank.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="feature-title">Family Dining</h3>
+                    <p class="feature-desc">A welcoming atmosphere perfect for families, friends, and celebrations of all kinds.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon"><i class="fas fa-umbrella-beach"></i></div>
+                    <h3 class="feature-title">Outdoor Seating</h3>
+                    <p class="feature-desc">Enjoy your meal under the Dubai sky with our comfortable outdoor dining area.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-3">
+                    <div class="feature-icon"><i class="fas fa-moon"></i></div>
+                    <h3 class="feature-title">Open Till 2 AM</h3>
+                    <p class="feature-desc">Late-night cravings? We've got you covered with our extended hours every single day.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-4">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3 class="feature-title">Friendly Staff</h3>
+                    <p class="feature-desc">Our team is dedicated to making every visit memorable with warm, attentive service.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                    <h3 class="feature-title">Fast Service</h3>
+                    <p class="feature-desc">Quick turnaround without compromising on quality. Your time matters to us.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+                    <h3 class="feature-title">Large Portions</h3>
+                    <p class="feature-desc">Generous servings that ensure you leave satisfied. Value for every dirham spent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">Our Menu</div>
+                <h2 class="section-title">Signature <span>Dishes</span></h2>
+                <p class="section-subtitle">From sizzling grills to refreshing smoothies, every item is crafted with passion and precision.</p>
+            </div>
+            <div class="menu-tabs animate-on-scroll">
+                <button class="menu-tab active" data-category="all">All Items</button>
+                <button class="menu-tab" data-category="grill">Grill & Shawarma</button>
+                <button class="menu-tab" data-category="indian">Indian & Kerala</button>
+                <button class="menu-tab" data-category="indo">Indo-Chinese</button>
+                <button class="menu-tab" data-category="beverages">Beverages</button>
+                <button class="menu-tab" data-category="bread">Bread & More</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">Visual Journey</div>
+                <h2 class="section-title">Our <span>Gallery</span></h2>
+                <p class="section-subtitle">A glimpse into the EAT MAX experience — from our kitchen to your table.</p>
+            </div>
+            <div class="gallery-masonry animate-on-scroll">
+                <div class="gallery-item gallery-item-1">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/cad93af4787a69d3f29dc3b1000177924b9a7fb9.jpg" alt="Premium Grilled Chicken">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Signature Grilled Chicken</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-2">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.thebakingchocolatess.com/a628e1d8e3ce29c35ff40be01763978eff0559a3.jpg" alt="Fresh Smoothies & Beverages">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Fresh Smoothies</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-3">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.magnific.com/440402429af9dbb736dd8690cde61378fd6adf62.jpg" alt="Authentic Kerala Cuisine">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Kerala Specials</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-4">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media-cdn.tripadvisor.com/cdd627dca917145effbe3fd6e48e0957b9af5a65.jpg" alt="Grilled Chicken Platter">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Charcoal Grill</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-5">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media.cntravellerme.com/07fd02fa8ad9d669502198c9d9bca8c4a72134ab.jpg" alt="Outdoor Dining Dubai">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Outdoor Seating</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-6">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cookoverheels.com/9e7b3f80e4d12fdba721ab8551752bbe76beedda.jpg" alt="Paneer Kadhai">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Paneer Kadhai</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-7">
+                    <img src="https://kimi-web-img.moonshot.cn/img/hebbarskitchen.com/63809d0e6bc4df5072730801e31006dcfac9d14e.jpeg" alt="Chilli Mushroom">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Chilli Mushroom</div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-8">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.thedeliciouscrescent.com/b074d0b05ae191af6ac161089cae1f7efa8ae71f.jpg" alt="Wheat Paratha">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-title">Fresh Paratha</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section section-padding" id="reviews">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">Testimonials</div>
+                <h2 class="section-title">What Our <span>Guests Say</span></h2>
+                <p class="section-subtitle">Real reviews from real customers who keep coming back for more.</p>
+            </div>
+            <div class="reviews-stats animate-on-scroll">
+                <div class="review-stat">
+                    <div class="review-stat-number">815+</div>
+                    <div class="review-stat-label">Happy Reviews</div>
+                </div>
+                <div class="review-stat">
+                    <div class="review-stat-number">4.1</div>
+                    <div class="review-stat-label">Average Rating</div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                <div class="review-stat">
+                    <div class="review-stat-number">100%</div>
+                    <div class="review-stat-label">Would Recommend</div>
+                </div>
+            </div>
+            <div class="reviews-carousel">
+                <div class="reviews-track" id="reviewsTrack">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">AR</div>
+                            <div class="review-meta">
+                                <h4>Ahmed R.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"The authentic Kerala taste here is unmatched in Dubai. The spicy chicken charcoal is absolutely incredible — perfectly grilled with the right amount of spice. Huge portions and very affordable!"</p>
+                        <div class="review-date">2 weeks ago</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">SK</div>
+                            <div class="review-meta">
+                                <h4>Sarah K.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Love the outdoor seating area! Perfect for family dinners. The staff is so friendly and the mango smoothie is the freshest I've had in Al Jaddaf. Will definitely be coming back!"</p>
+                        <div class="review-date">1 month ago</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">MJ</div>
+                            <div class="review-meta">
+                                <h4>Mohammed J.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Fast service and amazing Schezwan fried rice! I order delivery at least twice a week. The packaging is great and the food always arrives hot. Best budget restaurant in the area."</p>
+                        <div class="review-date">3 weeks ago</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">LP</div>
+                            <div class="review-meta">
+                                <h4>Lisa P.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"The paneer kadhai and garlic naan combo is to die for! As a vegetarian, I really appreciate the variety they offer. The ambiance is cozy and Instagram-worthy. Highly recommend!"</p>
+                        <div class="review-date">2 months ago</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">FK</div>
+                            <div class="review-meta">
+                                <h4>Faisal K.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Open until 2 AM which is a lifesaver for late night cravings! The shawarma is perfectly seasoned and the protein smoothie is my post-gym go-to. Great value for money."</p>
+                        <div class="review-date">1 week ago</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">NA</div>
+                            <div class="review-meta">
+                                <h4>Nora A.</h4>
+                                <div class="review-stars-small">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"A women-owned business that delivers excellence! The dal lasooni reminds me of home. The family-friendly atmosphere makes it our weekend spot. Keep up the amazing work!"</p>
+                        <div class="review-date">3 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-btn" id="prevReview"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn" id="nextReview"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section section-padding" id="location">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label">Find Us</div>
+                <h2 class="section-title">Visit <span>EAT MAX</span></h2>
+                <p class="section-subtitle">Located inside Pulse Al Jaddaf Hotel, we're easy to find and hard to forget.</p>
+            </div>
+            <div class="location-grid">
+                <div class="location-map animate-on-scroll">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.8625!2d55.3215!3d25.2256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f682829c85c07%3A0xa5eda9fb3c93b69d!2sAl%20Jadaf%20-%20Dubai%20-%20United%20Arab%20Emirates!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="location-info">
+                    <div class="location-card animate-on-scroll delay-1">
+                        <div class="location-card-header">
+                            <div class="location-card-icon"><i class="fas fa-store"></i></div>
+                            <div class="location-card-title">Restaurant Name</div>
+                        </div>
+                        <div class="location-card-value">EAT MAX RESTAURANT LLC</div>
+                        <div class="business-tags">
+                            <span class="business-tag">Women-Owned</span>
+                            <span class="business-tag">Family Friendly</span>
+                        </div>
+                    </div>
+                    <div class="location-card animate-on-scroll delay-2">
+                        <div class="location-card-header">
+                            <div class="location-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="location-card-title">Address</div>
+                        </div>
+                        <div class="location-card-value">
+                            Al Jadaf – Dubai – United Arab Emirates<br>
+                            <small style="color: var(--subtle-gold);">Located Inside: Pulse Al Jaddaf Hotel</small>
+                        </div>
+                    </div>
+                    <div class="location-card animate-on-scroll delay-3">
+                        <div class="location-card-header">
+                            <div class="location-card-icon"><i class="fas fa-phone"></i></div>
+                            <div class="location-card-title">Phone</div>
+                        </div>
+                        <div class="location-card-value">
+                            <a href="tel:+971553107788">+971 55 310 7788</a>
+                        </div>
+                    </div>
+                    <div class="location-card animate-on-scroll delay-4">
+                        <div class="location-card-header">
+                            <div class="location-card-icon"><i class="fas fa-clock"></i></div>
+                            <div class="location-card-title">Business Hours</div>
+                        </div>
+                        <div class="location-card-value">
+                            Open Daily Until 2:00 AM<br>
+                            <small style="color: rgba(255,255,255,0.4);">Dine-in · Kerbside Pickup · No-Contact Delivery</small>
+                        </div>
+                    </div>
+                    <div class="location-actions animate-on-scroll delay-5">
+                        <a href="https://wa.me/971553107788" target="_blank" class="location-btn location-btn-primary">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Chat
+                        </a>
+                        <a href="tel:+971553107788" class="location-btn location-btn-outline">
+                            <i class="fas fa-phone"></i> Click to Call
+                        </a>
+                        <a href="https://maps.google.com/?q=Pulse+Al+Jadaf+Hotel+Al+Jadaf+Dubai" target="_blank" class="location-btn location-btn-outline">
+                            <i class="fas fa-location-arrow"></i> Navigate Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-text">EAT MAX</div>
+                    <div class="logo-sub">RESTAURANT LLC</div>
+                    <p>Authentic Kerala flavors meet modern Dubai dining. Experience premium cafe vibes, affordable pricing, and unforgettable taste in the heart of Al Jaddaf.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/971553107788" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Dine-In</a></li>
+                        <li><a href="#">Takeaway</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="#">Private Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact & Hours</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Pulse Al Jaddaf Hotel,<br>Al Jadaf, Dubai, UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span><a href="tel:+971553107788" style="color: rgba(255,255,255,0.5);">+971 55 310 7788</a></span>
+                    </div>
+                    <div class="footer-hours">
+                        <div class="footer-hour-row">
+                            <span>Monday – Sunday</span>
+                            <span>Until 2:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2024 EAT MAX RESTAURANT LLC. All rights reserved.
+                </div>
+                <div class="footer-tagline">
+                    "Designed for modern Dubai dining experiences."
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/971553107788" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav">
+        <div class="mobile-bottom-nav-items">
+            <a href="#home" class="mobile-nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#menu" class="mobile-nav-item">
+                <i class="fas fa-utensils"></i>
+                <span>Menu</span>
+            </a>
+            <a href="tel:+971553107788" class="mobile-nav-item">
+                <i class="fas fa-phone"></i>
+                <span>Call</span>
+            </a>
+            <a href="#location" class="mobile-nav-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Location</span>
+            </a>
+        </div>
+    </nav>
+
+    <script>
+        // ===== LOADING SCREEN =====
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loadingScreen').classList.add('hidden');
+            }, 1500);
+        });
+
+        // ===== NAVBAR SCROLL =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== MOBILE MENU =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        mobileMenuClose.addEventListener('click', closeMobileMenu);
+
+        function closeMobileMenu() {
+            mobileMenuOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // ===== SCROLL ANIMATIONS =====
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ===== MENU DATA & TABS =====
+        const menuItems = [
+            { name: "Spicy Chicken Charcoal", desc: "Tender chicken marinated in aromatic spices, slow-grilled over charcoal for that authentic smoky flavor.", price: "28", rating: 4.8, category: "grill", image: "https://kimi-web-img.moonshot.cn/img/t4.ftcdn.net/c2426a648864ce6c2c6a6e78b4f257b1fd677535.jpg", badge: "Chef's Choice" },
+            { name: "Schezwan Fried Rice", desc: "Wok-tossed rice with Schezwan sauce, fresh vegetables, and a hint of garlic. Bold and flavorful.", price: "18", rating: 4.6, category: "indo", image: "https://kimi-web-img.moonshot.cn/img/www.cookclickndevour.com/98b8e8705fb2302226babbcc2171deb086b90848.jpg", badge: "Popular" },
+            { name: "Grill Chicken", desc: "Classic grilled chicken served with fries and fresh salad. A timeless favorite done right.", price: "25", rating: 4.7, category: "grill", image: "https://kimi-web-img.moonshot.cn/img/media-cdn.tripadvisor.com/cdd627dca917145effbe3fd6e48e0957b9af5a65.jpg" },
+            { name: "Mushroom Chilli", desc: "Crispy mushrooms tossed in spicy chilli sauce with bell peppers and spring onions.", price: "16", rating: 4.5, category: "indo", image: "https://kimi-web-img.moonshot.cn/img/hebbarskitchen.com/63809d0e6bc4df5072730801e31006dcfac9d14e.jpeg", badge: "Veg" },
+            { name: "Paneer Kadhai", desc: "Fresh cottage cheese cubes cooked in rich tomato gravy with capsicum and aromatic kadhai masala.", price: "22", rating: 4.8, category: "indian", image: "https://kimi-web-img.moonshot.cn/img/cookoverheels.com/9e7b3f80e4d12fdba721ab8551752bbe76beedda.jpg", badge: "Veg" },
+            { name: "Dal Lasooni", desc: "Creamy yellow lentils tempered with garlic, cumin, and ghee. Comfort food at its finest.", price: "14", rating: 4.6, category: "indian", image: "https://kimi-web-img.moonshot.cn/img/img.magnific.com/440402429af9dbb736dd8690cde61378fd6adf62.jpg" },
+            { name: "Garlic Naan", desc: "Soft, fluffy tandoor-baked bread brushed with garlic butter and fresh coriander.", price: "5", rating: 4.7, category: "bread", image: "https://kimi-web-img.moonshot.cn/img/img.freepik.com/7f9b4ea03c5f7ba183c4a219fd6c521cc74b114e.jpg" },
+            { name: "Wheat Paratha", desc: "Layered whole wheat flatbread, perfectly flaky and ideal with any curry or on its own.", price: "4", rating: 4.5, category: "bread", image: "https://kimi-web-img.moonshot.cn/img/www.thedeliciouscrescent.com/b074d0b05ae191af6ac161089cae1f7efa8ae71f.jpg" },
+            { name: "Fresh Mango Juice", desc: "Sun-ripened mangoes blended into a refreshing, naturally sweet tropical delight.", price: "12", rating: 4.9, category: "beverages", image: "https://kimi-web-img.moonshot.cn/img/t3.ftcdn.net/d151aa0ea6bb3d595987059555b9ca7600f832bb.jpg", badge: "Fresh" },
+            { name: "Blackberry Smoothie", desc: "Antioxidant-rich blackberry smoothie with yogurt and a touch of honey. Healthy and delicious.", price: "15", rating: 4.7, category: "beverages", image: "https://kimi-web-img.moonshot.cn/img/bitesofwellness.com/46b4a69d7e27f7b3cf4cb94658e0979f54d105fb.webp" },
+            { name: "Protein Smoothie", desc: "Power-packed smoothie with banana, peanut butter, protein, and almond milk. Fuel your day.", price: "18", rating: 4.6, category: "beverages", image: "https://kimi-web-img.moonshot.cn/img/www.thebakingchocolatess.com/a628e1d8e3ce29c35ff40be01763978eff0559a3.jpg", badge: "Healthy" },
+            { name: "Club Sandwich", desc: "Triple-decker sandwich with grilled chicken, fresh veggies, cheese, and our signature sauce.", price: "20", rating: 4.5, category: "grill", image: "https://kimi-web-img.moonshot.cn/img/img.freepik.com/bbe170b8595ea1bf368f6f27626748123f3503a7.jpg" },
+            { name: "Shawarma Platter", desc: "Authentic Middle Eastern shawarma with tender meat, tahini, pickles, and warm pita bread.", price: "22", rating: 4.7, category: "grill", image: "https://kimi-web-img.moonshot.cn/img/img.freepik.com/93188df138bcb7966f60d581c65f10c21e6c5c69.jpg", badge: "Bestseller" },
+            { name: "Kerala Fish Curry", desc: "Traditional Kerala-style fish curry with coconut milk, curry leaves, and tamarind.", price: "30", rating: 4.8, category: "indian", image: "https://kimi-web-img.moonshot.cn/img/foodiesterminal.com/6a9e8c442308c9feec61c99c3711cf7a2416e0b2.jpg", badge: "Kerala Special" }
+        ];
+
+        function renderMenu(category = 'all') {
+            const grid = document.getElementById('menuGrid');
+            const filtered = category === 'all' ? menuItems : menuItems.filter(item => item.category === category);
+
+            grid.innerHTML = filtered.map((item, index) => `
+                <div class="menu-card animate-on-scroll delay-${(index % 5) + 1}">
+                    <div class="menu-card-image">
+                        <img src="${item.image}" alt="${item.name}" loading="lazy">
+                        ${item.badge ? `<span class="menu-card-badge">${item.badge}</span>` : ''}
+                        <div class="menu-card-rating">
+                            <i class="fas fa-star"></i> ${item.rating}
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">${item.name}</h3>
+                        <p class="menu-card-desc">${item.desc}</p>
+                        <div class="menu-card-footer">
+                            <div class="menu-card-price">AED ${item.price}</div>
+                            <button class="add-to-cart" aria-label="Add ${item.name} to cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Re-observe new elements
+            document.querySelectorAll('#menuGrid .animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        renderMenu();
+
+        // Tab switching
+        document.querySelectorAll('.menu-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                renderMenu(tab.dataset.category);
+            });
+        });
+
+        // ===== REVIEWS CAROUSEL =====
+        const reviewsTrack = document.getElementById('reviewsTrack');
+        const prevBtn = document.getElementById('prevReview');
+        const nextBtn = document.getElementById('nextReview');
+        let currentSlide = 0;
+        const cardWidth = 400; // approximate card width + gap
+
+        function updateCarousel() {
+            const maxSlide = Math.max(0, reviewsTrack.children.length - Math.floor(window.innerWidth / cardWidth));
+            currentSlide = Math.min(currentSlide, maxSlide);
+            currentSlide = Math.max(0, currentSlide);
+            reviewsTrack.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentSlide = Math.max(0, currentSlide - 1);
+            updateCarousel();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentSlide++;
+            updateCarousel();
+        });
+
+        // Auto-scroll reviews
+        setInterval(() => {
+            const maxSlide = Math.max(0, reviewsTrack.children.length - Math.floor(window.innerWidth / cardWidth));
+            if (currentSlide >= maxSlide) {
+                currentSlide = 0;
+            } else {
+                currentSlide++;
+            }
+            updateCarousel();
+        }, 5000);
+
+        // ===== MOBILE BOTTOM NAV ACTIVE STATE =====
+        const sections = document.querySelectorAll('section[id]');
+        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            mobileNavItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') === '#' + current) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ===== ADD TO CART FEEDBACK =====
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('.add-to-cart')) {
+                const btn = e.target.closest('.add-to-cart');
+                const original = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i>';
+                btn.style.background = '#25D366';
+                setTimeout(() => {
+                    btn.innerHTML = original;
+                    btn.style.background = '';
+                }, 1500);
+            }
+        });
+    </script>
+</body>
+</html>
